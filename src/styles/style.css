@@ -1,0 +1,401 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(172, 229, 255);
+}
+
+.team-load {
+  width: 90%;
+  margin-right: 10px;
+}
+
+.team-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+
+}
+
+.employee {
+  width: 220px;
+  padding: 18px;
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+
+}
+
+.employee__delete {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2a91f8;
+  color: #0b0b0b;
+  cursor: pointer;
+}
+
+/* состояние кнопки при наведении */
+.employee__delete:hover {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.team-load__select {
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: white;
+  color: #334155;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+.team-load__input {
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+
+.team-load__select:focus,
+.team-load__input:focus {
+  border-color: #2563eb;
+}
+
+
+.team-load__button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+
+.team-load__button:hover {
+  background-color: #1d4ed8;
+}
+
+
+.team-load__resource-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px;
+  margin-bottom: 15px;
+  background-color: white;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+}
+
+
+.team-load__employee-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+  background-color: white;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+}
+
+.sidebar h2 {
+  text-align: center;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 12px;
+  color: #334155;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar a:hover {
+  background-color: #f1f5f9;
+}
+
+.sidebar a.active {
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+/*--------------*/
+.task-list {
+  width: 100%;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.task-list__title {
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+
+.task-list__input,
+.task-list__select {
+  padding: 9px 12px;
+  margin: 0 6px 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.task-list__input:focus,
+.task-list__select:focus {
+  border-color: #888;
+}
+
+
+.task-list__actions {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 20px;
+}
+
+.task-list__button {
+  padding: 9px 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+}
+
+.task-list__button:hover {
+  background: #f5f5f5;
+}
+
+.task-list__button--cancel {
+  color: #777;
+}
+
+
+.task-list__table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  background: #fff;
+}
+
+
+.task-list__table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.task-list__table-wrapper th,
+.task-list__table-wrapper td {
+  padding: 13px 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.task-list__table-wrapper th {
+  background: #f8f8f8;
+  font-weight: 600;
+  color: #555;
+}
+
+.task-list__table-wrapper tbody tr:hover {
+  background: #fafafa;
+}
+
+
+.task-list__table-wrapper tbody button {
+  padding: 6px 10px;
+  margin-right: 6px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #444;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.task-list__table-wrapper tbody button:hover {
+  background: #f2f2f2;
+}
+
+
+.task-list__pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 16px;
+}
+
+.task-list__pagination button {
+  padding: 7px 11px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+}
+
+.task-list__pagination button:hover:not(:disabled) {
+  background: #f2f2f2;
+}
+
+.task-list__pagination button.active {
+  background: #333;
+  color: #fff;
+  border-color: #333;
+}
+
+.task-list__pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.task-list__stats {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+}
+
+.task-list__stat-card {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
+.task-list__stat-card h3 {
+  font-size: 14px;
+  font-weight: 400;
+  color: #777;
+}
+
+.task-list__stat-card p {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.task-list__filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-list__description {
+  text-align: left;
+}
+
+
+.task-list__form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  background: #fff;
+}
+
+
+.task-list__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.quarter-stats {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.stat-card p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.pagination button.active {
+  background-color: #2563eb;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+
+
+.content {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 5px;
+}
+
+.dashboard {
+  flex: 1;
+  /* занимаем все свободное место */
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 5px;
+}
+
+.dashboard-stats {
+  display: flex;
+  gap: 10px;
+  background-color: white;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  flex: 1;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  text-align: center;
+}
+
+.stat-card h3 {
+  margin: 0px;
+  font-size: 20px;
+}
+
+.stat-card p {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 10px 0 0;
+}
